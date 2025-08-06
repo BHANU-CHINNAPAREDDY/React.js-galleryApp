@@ -1,0 +1,28 @@
+.gallery-container{
+    background-color: #ffffff;
+    font-family: 'Roboto';
+    margin: 20px;
+}
+.image-container{
+    width: 100%;
+}
+.selected-image{
+    width: 90%;
+}
+@media screen and (min-width:768px) {
+    .selected-image{
+        width: 60%;
+    }
+}
+.gallery-header{
+    color: #1e293b;
+}
+.gallery-description{
+    color: #64748b;
+}
+.gallery-images-container{
+    list-style-type: none;
+    padding: 0px;
+    display: flex;
+    flex-wrap: wrap;
+}

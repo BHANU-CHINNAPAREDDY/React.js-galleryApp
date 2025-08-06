@@ -1,0 +1,7 @@
+.thumbnail-image{
+    opacity: 0.5;
+    margin: 5px;
+}
+.active-image{
+    opacity: 1;
+}
